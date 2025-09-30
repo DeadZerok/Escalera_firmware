@@ -1,0 +1,33 @@
+.pio
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+
+include/config/conexiones.h
+
+# PlatformIO
+/.pio/
+.pioenvs/
+.env
+*.pio
+
+# Arduino IDE
+*.elf
+*.bin
+*.hex
+*.eep
+*.map
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Linux
+*.swp
+
+# Logs
+*.log
+
